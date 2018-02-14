@@ -1,6 +1,6 @@
 Register Page:
 
- ![](ase-lab-assignments/lab2/documentation/registerpage1.PNG)
+![](https://github.com/Samhitha1193/ase-lab-assignments/wiki/Lab-assignment-2/_edit)
 
  
 
