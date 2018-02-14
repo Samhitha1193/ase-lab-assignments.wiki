@@ -8,11 +8,15 @@ Register Page:
 
 Login Page:
 
- 
+ ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab2/documentation/loginpage1.PNG)
+
+![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab2/documentation/loginpage2.PNG)
 
  
 
 Oauth login using Facebook:
+
+
  
 
 Created App in facebook and included the App ID in the code to get connected to facebook:
