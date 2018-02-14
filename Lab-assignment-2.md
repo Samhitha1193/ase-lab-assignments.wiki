@@ -1,4 +1,4 @@
-(ase-lab-assignments/lab2/documentation/registerpage2.PNG)Register Page:
+Register Page:
 
  ![](ase-lab-assignments/lab2/documentation/registerpage1.PNG)
 
