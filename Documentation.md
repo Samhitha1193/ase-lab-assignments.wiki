@@ -1,3 +1,19 @@
+Initially, the user has to register using the register button in the first page:
+
+The entered details are stored in local storage in HTML.
+
+When the user clicks on login, the entered details are checked with the details in the local storage and then logs in.
+
+Here, we have given the option to the user to login with facebook as well. It was done by creating the application in Facebook developer account and giving the App ID in the login html page.
+
+From login page, user is redirected to the home page of the website where the services for weather and Calculation of calories are present.
+
+About and contact pages display the contents of the project and contact details of the project members respectively.
+
+All the screenshots and code snippets for the above are provided below:
+
+Initial page:
+
 Register Page:
 
  ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab2/documentation/registerpage1.PNG)
