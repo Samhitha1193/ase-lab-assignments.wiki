@@ -13,6 +13,8 @@ About and contact pages display the contents of the project and contact details 
 All the screenshots and code snippets for the above are provided below:
 
 Initial page:
+![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab2/documentation/frontpage.PNG)
+
 
 Register Page:
 
