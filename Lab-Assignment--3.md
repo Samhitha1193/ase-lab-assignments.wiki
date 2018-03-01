@@ -26,12 +26,18 @@ The user has to punch in the usename/email
 ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%203/documentation/username.JPG)
 
 FIREBASE
+
 ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%203/documentation/firebase1.JPG)
 
 FIREBASE
 Authentication
+
 ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%203/documentation/firebase2.JPG)
 
 CHECKING
+
 ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%203/documentation/checking.JPG)
+
+SPEECH AND TEXT APPLICATION
+![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%203/documentation/speech%26text.JPG)
 
