@@ -9,3 +9,7 @@ that uses an Android feature and a knowledge service. The app also makes use of 
 PROCEDURE:
 
 FIRST WE CREATE AN ANDROID APPLICATION 
+
+
+REGISTER 
+![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%203/documentation/signup.JPG)
