@@ -34,7 +34,7 @@ Punching in the password
 
 3. HOME-PAGE
 
-
+![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%203/documentation/pre_sigin.JPG )
 The user has to punch in the usename/email
 ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%203/documentation/username.JPG)
 
