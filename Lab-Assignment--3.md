@@ -45,4 +45,4 @@ CODE SNIPPETS
 ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%203/documentation/code.JPG)
 
 CODE SNIPPETS
-https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%203/documentation/code2.JPG
+![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%203/documentation/code2.JPG)
