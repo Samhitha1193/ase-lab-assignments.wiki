@@ -10,6 +10,7 @@ PROCEDURE:
 
 FIRST WE CREATE AN ANDROID APPLICATION 
 
+LOGIN PAGE
 
 REGISTRATION PAGE 
 As i have already registered its shows blurr the fields to be put in.
