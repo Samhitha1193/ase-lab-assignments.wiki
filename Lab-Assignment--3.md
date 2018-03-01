@@ -21,6 +21,9 @@ LOGIN PAGE
 As i have already registered its shows blurr the fields to be put in.
 ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%203/documentation/signup.JPG)
 
+Punching in the password
+![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%203/documentation/pswd.JPG)
+
 3.HOME-PAGE
 The user has to punch in the usename/email
 ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%203/documentation/username.JPG)
