@@ -11,5 +11,6 @@ PROCEDURE:
 FIRST WE CREATE AN ANDROID APPLICATION 
 
 
-REGISTER 
+REGISTRATION PAGE 
+As i have already registered its shows blurr the fields to be put in.
 ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%203/documentation/signup.JPG)
