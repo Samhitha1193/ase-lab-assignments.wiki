@@ -92,22 +92,22 @@ Checks if the user already exists:
 
 Checks if both the passwords match:
 
- ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%204/documentation/Picture13.png)
+ ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%204/documentation/Picture12.png)
 
 
 Plugin used: We have used the cordova plugin to access the camera which scans the barcode and displays the information.
 
  
-![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%204/documentation/Picture14.png)
+![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%204/documentation/Picture13.png)
 
-![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%204/documentation/Picture15.png)
+![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%204/documentation/Picture14.png)
 
 
  
 
 Code snippet for barcode scanner:
 
- ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%204/documentation/Picture16.png)
+ ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%204/documentation/Picture15.png)
 
 
 
@@ -117,20 +117,20 @@ Code snippet for barcode scanner:
 Performance: Use YSlow to analyze the performance of all your pages
 
 YSlow analysis of Welcome page:
-![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%204/documentation/Picture17.png)
+![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%204/documentation/Picture16.png)
 
  
 
 YSlow analysis of Registration page:
 
- ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%204/documentation/Picture18.png)
+ ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%204/documentation/Picture17.png)
 
 
 YSlow analysis of Login page:
 
- ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%204/documentation/Picture19.png)
+ ![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%204/documentation/Picture18.png)
 
 
 YSlow analysis of Home page:
  
-![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%204/documentation/Picture20.png)
+![](https://github.com/Samhitha1193/ase-lab-assignments/blob/master/lab%204/documentation/Picture19.png)
