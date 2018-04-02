@@ -1,12 +1,38 @@
 Name: Swati Singh
+
+
+
+
+
 Class ID: 35
+
+
+
 Email: ss3m6@mail.umkc.edu
+
+
+
+
+
+
+
 Professor: Yugyung Lee
 
 
 Technical Partner: Name: Samhitha Tummanapalli
+
+
 Class ID: 45
+
+
+
+
+
 Email: sthfp@mail.umkc.edu
+
+
+
+
 
 
 
