@@ -74,7 +74,7 @@ Heroku cloud deployment of application
 
 
 
-NPM module associated with semester project
+NPM module associated with -  our code uses the node module to save the user's data into text file 
 
 
 
